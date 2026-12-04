@@ -23,7 +23,7 @@ serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 sha2 = "0.11"
 sqlx = { version = "0.9", default-features = false, features = ["runtime-tokio", "sqlite", "macros", "migrate"] }
-stream-download = { version = "0.24", features = ["reqwest", "temp-storage"] }
+stream-download = { version = "0.25", features = ["reqwest", "temp-storage"] }
 strum = { version = "0.28", features = ["derive"] }
 tarpc = { version = "0.38", features = ["serde-transport", "serde-transport-json", "unix"] }
 tempfile = "3"
