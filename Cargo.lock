@@ -2771,9 +2771,9 @@ checksum = "a2eb9349b6444b326872e140eb1cf5e7c522154d69e7a0ffb0fb81c06b37543f"
 
 [[package]]
 name = "stream-download"
-version = "0.25.1"
+version = "0.25.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "04c41630a3204c017cf85200941ae2118aa26201b8f79e25bf867c42dc929f47"
+checksum = "7e837587e2d4a624f458c5527d43bf45b73df1e49d649f96338364b749806cca"
 dependencies = [
  "bytes",
  "educe 0.8.1",
